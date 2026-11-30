@@ -1,0 +1,236 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brandbook AMR</title><meta name="description" content="Logos da Áthila Mendes Representações, das marcas e dos clientes em fundo branco."><style>
+/* Layout: cabeçalho azul AMR com filete amarelo, barra fixa com busca e tema, grades de cartões com a logo sempre sobre branco. */
+:root{--az:#2A3A94;--am:#FFC20E;--bg:#f3f4fa;--fg:#1b1f3a;--mut:#5c6286;--card:#ffffff;--line:#dfe2f0;--chip:#e8ebfa;--chipfg:#2A3A94;--btn:#2A3A94;--btnfg:#ffffff;--alt:#FFC20E;--altfg:#1b1f3a;--imgbg:#ffffff;--font:"Segoe UI",system-ui,Arial,sans-serif;--head:"Space Grotesk","Segoe UI",system-ui,Arial,sans-serif}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#10122a;--fg:#e8eaf8;--mut:#9aa0c8;--card:#1a1d3d;--line:#2b2f5c;--chip:#242850;--chipfg:#cdd3ff;--btn:#4a5cd0;--btnfg:#fff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10122a;--fg:#e8eaf8;--mut:#9aa0c8;--card:#1a1d3d;--line:#2b2f5c;--chip:#242850;--chipfg:#cdd3ff;--btn:#4a5cd0;--btnfg:#fff;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:15px;margin:0}
+.w{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));max-width:1400px;margin:0 auto}
+header{background:#2A3A94;color:#fff;border-bottom:6px solid var(--am);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px);padding-bottom:22px}
+header .w{max-width:none}
+h1{font-family:var(--head);margin:0 0 6px;font-size:clamp(24px,4vw,34px);text-wrap:balance}
+header p{margin:0;opacity:.88;max-width:62ch}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--card)}
+nav .w{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding-block:10px;max-width:none}
+nav a{color:var(--chipfg);background:var(--chip);text-decoration:none;font-weight:600;padding:6px 14px;border-radius:999px}
+nav input{margin-left:auto;min-width:0;flex:1 1 200px;max-width:300px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--fg);font:inherit}
+.tg{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.tg button{border:0;background:transparent;color:var(--fg);font:600 13px var(--font);padding:7px 12px;cursor:pointer}
+.tg button[aria-pressed="true"]{background:var(--btn);color:var(--btnfg)}
+nav a:focus-visible,nav input:focus-visible,button:focus-visible,.dl a:focus-visible,.zip:focus-visible,.allb:focus-visible{outline:3px solid var(--am);outline-offset:2px}
+main{padding-block:6px 40px}
+.sh{display:flex;gap:12px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;margin:30px 0 14px}
+h2{font-family:var(--head);color:var(--fg);font-size:24px;margin:0;border-left:6px solid var(--am);padding-left:12px}
+h2 small{display:block;font:400 13px var(--font);color:var(--mut);margin-top:2px}
+.zip{background:transparent;color:var(--chipfg);border:1.5px solid var(--chipfg);border-radius:999px;padding:7px 16px;font:600 13px var(--font);cursor:pointer;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.card{margin:0;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.img{background:var(--imgbg);height:160px;display:flex;align-items:center;justify-content:center;padding:10px;border-bottom:1px solid var(--line)}
+.img img{max-width:100%;max-height:100%;object-fit:contain}
+figcaption{padding:10px 12px 12px;display:flex;flex-direction:column;gap:2px;overflow-wrap:anywhere}
+figcaption span{font-size:12px;color:var(--mut);min-height:1.2em}
+.dl{display:flex;gap:8px;margin-top:8px}
+.dl button,.dl a{flex:1;border:0;border-radius:8px;padding:8px 0;background:var(--btn);color:var(--btnfg);font:600 13px var(--font);cursor:pointer;text-align:center;text-decoration:none}
+.dl button.alt,.dl a.alt{background:var(--alt);color:var(--altfg)}
+button[disabled]{opacity:.6;cursor:progress}
+.full{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.full button,.full a.allb{background:var(--alt);color:var(--altfg);border:0;border-radius:8px;padding:9px 18px;font:700 14px var(--font);cursor:pointer;text-decoration:none}
+.full span{color:var(--mut);flex:1 1 240px}
+#msg{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#1b1f3a;color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;max-width:90vw;z-index:20}
+footer{color:var(--mut);font-size:13px;padding-block:8px 28px}
+.hide{display:none!important}
+</style></head><body>
+<header><div class="w"><h1>Brandbook · Áthila Mendes Representações</h1><p>Logos da AMR, das marcas representadas e dos clientes, todas em fundo branco. Baixe cada uma em JPEG ou PDF, ou o grupo inteiro em ZIP.</p></div></header>
+<nav><div class="w"><a href="#AMR">AMR</a><a href="#Marcas">Marcas</a><a href="#Clientes">Clientes</a>
+<div class="tg" role="group" aria-label="Tema da página"><button type="button" data-th="auto" aria-pressed="true">Auto</button><button type="button" data-th="light" aria-pressed="false">Fundo claro</button><button type="button" data-th="dark" aria-pressed="false">Escuro</button></div>
+<input id="q" type="search" placeholder="Buscar logo (ex.: nilo, pointer)" aria-label="Buscar logo"></div></nav>
+<main class="w">
+<div class="full"><a class="allb" href="Brandbook%20AMR.pdf" download>Baixar catálogo completo (PDF)</a><span>Todas as logos num único PDF, para ver ou enviar.</span></div>
+<section id="AMR"><div class="sh"><h2>AMR<small>2 logos · Logo oficial e símbolo</small></h2><a class="zip" href="zips/Logos%20AMR%20(JPEG).zip" download>Baixar todas (ZIP)</a></div><div class="grid"><figure class="card" data-q="amr - áthila mendes representações principal (horizontal)">
+<div class="img"><img loading="lazy" src="logos/AMR/AMR%20-%20Principal.jpg" alt="AMR - Áthila Mendes Representações"></div>
+<figcaption><b>AMR - Áthila Mendes Representações</b><span>Principal (horizontal)</span>
+<div class="dl"><a href="logos/AMR/AMR%20-%20Principal.jpg" download>JPEG</a><a href="logos/AMR/AMR%20-%20Principal.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="amr - áthila mendes representações símbolo">
+<div class="img"><img loading="lazy" src="logos/AMR/AMR%20-%20Simbolo.jpg" alt="AMR - Áthila Mendes Representações"></div>
+<figcaption><b>AMR - Áthila Mendes Representações</b><span>Símbolo</span>
+<div class="dl"><a href="logos/AMR/AMR%20-%20Simbolo.jpg" download>JPEG</a><a href="logos/AMR/AMR%20-%20Simbolo.pdf" download class="alt">PDF</a></div></figcaption></figure></div></section>
+<section id="Marcas"><div class="sh"><h2>Marcas representadas<small>23 logos · Indústrias da carteira</small></h2><a class="zip" href="zips/Logos%20Marcas%20(JPEG).zip" download>Baixar todas (ZIP)</a></div><div class="grid"><figure class="card" data-q="pointer ">
+<div class="img"><img loading="lazy" src="logos/Marcas/Pointer.jpg" alt="Pointer"></div>
+<figcaption><b>Pointer</b><span> </span>
+<div class="dl"><a href="logos/Marcas/Pointer.jpg" download>JPEG</a><a href="logos/Marcas/Pointer.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="durafix ">
+<div class="img"><img loading="lazy" src="logos/Marcas/Durafix.jpg" alt="Durafix"></div>
+<figcaption><b>Durafix</b><span> </span>
+<div class="dl"><a href="logos/Marcas/Durafix.jpg" download>JPEG</a><a href="logos/Marcas/Durafix.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="acqua ">
+<div class="img"><img loading="lazy" src="logos/Marcas/Acqua.jpg" alt="Acqua"></div>
+<figcaption><b>Acqua</b><span> </span>
+<div class="dl"><a href="logos/Marcas/Acqua.jpg" download>JPEG</a><a href="logos/Marcas/Acqua.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="atlas ">
+<div class="img"><img loading="lazy" src="logos/Marcas/Atlas.jpg" alt="Atlas"></div>
+<figcaption><b>Atlas</b><span> </span>
+<div class="dl"><a href="logos/Marcas/Atlas.jpg" download>JPEG</a><a href="logos/Marcas/Atlas.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="3m ">
+<div class="img"><img loading="lazy" src="logos/Marcas/3M.jpg" alt="3M"></div>
+<figcaption><b>3M</b><span> </span>
+<div class="dl"><a href="logos/Marcas/3M.jpg" download>JPEG</a><a href="logos/Marcas/3M.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="wd-40 ">
+<div class="img"><img loading="lazy" src="logos/Marcas/WD-40.jpg" alt="WD-40"></div>
+<figcaption><b>WD-40</b><span> </span>
+<div class="dl"><a href="logos/Marcas/WD-40.jpg" download>JPEG</a><a href="logos/Marcas/WD-40.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="mundial prime ">
+<div class="img"><img loading="lazy" src="logos/Marcas/Mundial%20Prime.jpg" alt="Mundial Prime"></div>
+<figcaption><b>Mundial Prime</b><span> </span>
+<div class="dl"><a href="logos/Marcas/Mundial%20Prime.jpg" download>JPEG</a><a href="logos/Marcas/Mundial%20Prime.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="marchezan ">
+<div class="img"><img loading="lazy" src="logos/Marcas/Marchezan.jpg" alt="Marchezan"></div>
+<figcaption><b>Marchezan</b><span> </span>
+<div class="dl"><a href="logos/Marcas/Marchezan.jpg" download>JPEG</a><a href="logos/Marcas/Marchezan.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="padrão forte ">
+<div class="img"><img loading="lazy" src="logos/Marcas/Padrao%20Forte.jpg" alt="Padrão Forte"></div>
+<figcaption><b>Padrão Forte</b><span> </span>
+<div class="dl"><a href="logos/Marcas/Padrao%20Forte.jpg" download>JPEG</a><a href="logos/Marcas/Padrao%20Forte.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="cidax ">
+<div class="img"><img loading="lazy" src="logos/Marcas/CIDAX.jpg" alt="CIDAX"></div>
+<figcaption><b>CIDAX</b><span> </span>
+<div class="dl"><a href="logos/Marcas/CIDAX.jpg" download>JPEG</a><a href="logos/Marcas/CIDAX.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="roco ">
+<div class="img"><img loading="lazy" src="logos/Marcas/ROCO.jpg" alt="ROCO"></div>
+<figcaption><b>ROCO</b><span> </span>
+<div class="dl"><a href="logos/Marcas/ROCO.jpg" download>JPEG</a><a href="logos/Marcas/ROCO.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="bracol ">
+<div class="img"><img loading="lazy" src="logos/Marcas/Bracol.jpg" alt="Bracol"></div>
+<figcaption><b>Bracol</b><span> </span>
+<div class="dl"><a href="logos/Marcas/Bracol.jpg" download>JPEG</a><a href="logos/Marcas/Bracol.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="fujiwara ">
+<div class="img"><img loading="lazy" src="logos/Marcas/Fujiwara.jpg" alt="Fujiwara"></div>
+<figcaption><b>Fujiwara</b><span> </span>
+<div class="dl"><a href="logos/Marcas/Fujiwara.jpg" download>JPEG</a><a href="logos/Marcas/Fujiwara.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="volk ">
+<div class="img"><img loading="lazy" src="logos/Marcas/VOLK.jpg" alt="VOLK"></div>
+<figcaption><b>VOLK</b><span> </span>
+<div class="dl"><a href="logos/Marcas/VOLK.jpg" download>JPEG</a><a href="logos/Marcas/VOLK.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="steelflex ">
+<div class="img"><img loading="lazy" src="logos/Marcas/Steelflex.jpg" alt="Steelflex"></div>
+<figcaption><b>Steelflex</b><span> </span>
+<div class="dl"><a href="logos/Marcas/Steelflex.jpg" download>JPEG</a><a href="logos/Marcas/Steelflex.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="romazi ">
+<div class="img"><img loading="lazy" src="logos/Marcas/Romazi.jpg" alt="Romazi"></div>
+<figcaption><b>Romazi</b><span> </span>
+<div class="dl"><a href="logos/Marcas/Romazi.jpg" download>JPEG</a><a href="logos/Marcas/Romazi.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="astro ">
+<div class="img"><img loading="lazy" src="logos/Marcas/Astro.jpg" alt="Astro"></div>
+<figcaption><b>Astro</b><span> </span>
+<div class="dl"><a href="logos/Marcas/Astro.jpg" download>JPEG</a><a href="logos/Marcas/Astro.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="algo bom ">
+<div class="img"><img loading="lazy" src="logos/Marcas/Algo%20Bom.jpg" alt="Algo Bom"></div>
+<figcaption><b>Algo Bom</b><span> </span>
+<div class="dl"><a href="logos/Marcas/Algo%20Bom.jpg" download>JPEG</a><a href="logos/Marcas/Algo%20Bom.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="colson ">
+<div class="img"><img loading="lazy" src="logos/Marcas/Colson.jpg" alt="Colson"></div>
+<figcaption><b>Colson</b><span> </span>
+<div class="dl"><a href="logos/Marcas/Colson.jpg" download>JPEG</a><a href="logos/Marcas/Colson.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="casterine ">
+<div class="img"><img loading="lazy" src="logos/Marcas/Casterine.jpg" alt="Casterine"></div>
+<figcaption><b>Casterine</b><span> </span>
+<div class="dl"><a href="logos/Marcas/Casterine.jpg" download>JPEG</a><a href="logos/Marcas/Casterine.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="polyfort ">
+<div class="img"><img loading="lazy" src="logos/Marcas/Polyfort.jpg" alt="Polyfort"></div>
+<figcaption><b>Polyfort</b><span> </span>
+<div class="dl"><a href="logos/Marcas/Polyfort.jpg" download>JPEG</a><a href="logos/Marcas/Polyfort.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="plastsena ">
+<div class="img"><img loading="lazy" src="logos/Marcas/Plastsena.jpg" alt="Plastsena"></div>
+<figcaption><b>Plastsena</b><span> </span>
+<div class="dl"><a href="logos/Marcas/Plastsena.jpg" download>JPEG</a><a href="logos/Marcas/Plastsena.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="novo horizonte ">
+<div class="img"><img loading="lazy" src="logos/Marcas/Novo%20Horizonte.jpg" alt="Novo Horizonte"></div>
+<figcaption><b>Novo Horizonte</b><span> </span>
+<div class="dl"><a href="logos/Marcas/Novo%20Horizonte.jpg" download>JPEG</a><a href="logos/Marcas/Novo%20Horizonte.pdf" download class="alt">PDF</a></div></figcaption></figure></div></section>
+<section id="Clientes"><div class="sh"><h2>Clientes<small>32 logos · Distribuidoras e lojas atendidas</small></h2><a class="zip" href="zips/Logos%20Clientes%20(JPEG).zip" download>Baixar todas (ZIP)</a></div><div class="grid"><figure class="card" data-q="apiguana ">
+<div class="img"><img loading="lazy" src="logos/Clientes/Apiguana.jpg" alt="Apiguana"></div>
+<figcaption><b>Apiguana</b><span> </span>
+<div class="dl"><a href="logos/Clientes/Apiguana.jpg" download>JPEG</a><a href="logos/Clientes/Apiguana.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="assunção distribuidora ">
+<div class="img"><img loading="lazy" src="logos/Clientes/Assuncao%20Distribuidora.jpg" alt="Assunção Distribuidora"></div>
+<figcaption><b>Assunção Distribuidora</b><span> </span>
+<div class="dl"><a href="logos/Clientes/Assuncao%20Distribuidora.jpg" download>JPEG</a><a href="logos/Clientes/Assuncao%20Distribuidora.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="cdc distribuidora fundo azul">
+<div class="img"><img loading="lazy" src="logos/Clientes/CDC%20Distribuidora%20-%20Fundo%20azul.jpg" alt="CDC Distribuidora"></div>
+<figcaption><b>CDC Distribuidora</b><span>Fundo azul</span>
+<div class="dl"><a href="logos/Clientes/CDC%20Distribuidora%20-%20Fundo%20azul.jpg" download>JPEG</a><a href="logos/Clientes/CDC%20Distribuidora%20-%20Fundo%20azul.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="cdc distribuidora adesivo">
+<div class="img"><img loading="lazy" src="logos/Clientes/CDC%20Distribuidora%20-%20Adesivo.jpg" alt="CDC Distribuidora"></div>
+<figcaption><b>CDC Distribuidora</b><span>Adesivo</span>
+<div class="dl"><a href="logos/Clientes/CDC%20Distribuidora%20-%20Adesivo.jpg" download>JPEG</a><a href="logos/Clientes/CDC%20Distribuidora%20-%20Adesivo.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="codismac ">
+<div class="img"><img loading="lazy" src="logos/Clientes/Codismac.jpg" alt="Codismac"></div>
+<figcaption><b>Codismac</b><span> </span>
+<div class="dl"><a href="logos/Clientes/Codismac.jpg" download>JPEG</a><a href="logos/Clientes/Codismac.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="comercial maia principal">
+<div class="img"><img loading="lazy" src="logos/Clientes/Comercial%20Maia%20-%20Principal.jpg" alt="Comercial Maia"></div>
+<figcaption><b>Comercial Maia</b><span>Principal</span>
+<div class="dl"><a href="logos/Clientes/Comercial%20Maia%20-%20Principal.jpg" download>JPEG</a><a href="logos/Clientes/Comercial%20Maia%20-%20Principal.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="comercial maia adesivo">
+<div class="img"><img loading="lazy" src="logos/Clientes/Comercial%20Maia%20-%20Adesivo.jpg" alt="Comercial Maia"></div>
+<figcaption><b>Comercial Maia</b><span>Adesivo</span>
+<div class="dl"><a href="logos/Clientes/Comercial%20Maia%20-%20Adesivo.jpg" download>JPEG</a><a href="logos/Clientes/Comercial%20Maia%20-%20Adesivo.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="construfort ">
+<div class="img"><img loading="lazy" src="logos/Clientes/Construfort.jpg" alt="Construfort"></div>
+<figcaption><b>Construfort</b><span> </span>
+<div class="dl"><a href="logos/Clientes/Construfort.jpg" download>JPEG</a><a href="logos/Clientes/Construfort.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="distribuidora diógenes ">
+<div class="img"><img loading="lazy" src="logos/Clientes/Distribuidora%20Diogenes.jpg" alt="Distribuidora Diógenes"></div>
+<figcaption><b>Distribuidora Diógenes</b><span> </span>
+<div class="dl"><a href="logos/Clientes/Distribuidora%20Diogenes.jpg" download>JPEG</a><a href="logos/Clientes/Distribuidora%20Diogenes.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="distribuidora de ferragens (emblema) confirmar nome do cliente">
+<div class="img"><img loading="lazy" src="logos/Clientes/Distribuidora%20de%20Ferragens%20-%20Emblema.jpg" alt="Distribuidora de Ferragens (emblema)"></div>
+<figcaption><b>Distribuidora de Ferragens (emblema)</b><span>confirmar nome do cliente</span>
+<div class="dl"><a href="logos/Clientes/Distribuidora%20de%20Ferragens%20-%20Emblema.jpg" download>JPEG</a><a href="logos/Clientes/Distribuidora%20de%20Ferragens%20-%20Emblema.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="nilo maia distribuidora ">
+<div class="img"><img loading="lazy" src="logos/Clientes/Nilo%20Maia%20Distribuidora.jpg" alt="Nilo Maia Distribuidora"></div>
+<figcaption><b>Nilo Maia Distribuidora</b><span> </span>
+<div class="dl"><a href="logos/Clientes/Nilo%20Maia%20Distribuidora.jpg" download>JPEG</a><a href="logos/Clientes/Nilo%20Maia%20Distribuidora.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="nilo distribuidora preta (fundo branco)">
+<div class="img"><img loading="lazy" src="logos/Clientes/Nilo%20Distribuidora%20-%20Preta.jpg" alt="Nilo Distribuidora"></div>
+<figcaption><b>Nilo Distribuidora</b><span>Preta (fundo branco)</span>
+<div class="dl"><a href="logos/Clientes/Nilo%20Distribuidora%20-%20Preta.jpg" download>JPEG</a><a href="logos/Clientes/Nilo%20Distribuidora%20-%20Preta.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="nilo distribuidora branca (fundo preto)">
+<div class="img"><img loading="lazy" src="logos/Clientes/Nilo%20Distribuidora%20-%20Fundo%20preto.jpg" alt="Nilo Distribuidora"></div>
+<figcaption><b>Nilo Distribuidora</b><span>Branca (fundo preto)</span>
+<div class="dl"><a href="logos/Clientes/Nilo%20Distribuidora%20-%20Fundo%20preto.jpg" download>JPEG</a><a href="logos/Clientes/Nilo%20Distribuidora%20-%20Fundo%20preto.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="nilo distribuidora branca (fundo grafite)">
+<div class="img"><img loading="lazy" src="logos/Clientes/Nilo%20Distribuidora%20-%20Fundo%20grafite.jpg" alt="Nilo Distribuidora"></div>
+<figcaption><b>Nilo Distribuidora</b><span>Branca (fundo grafite)</span>
+<div class="dl"><a href="logos/Clientes/Nilo%20Distribuidora%20-%20Fundo%20grafite.jpg" download>JPEG</a><a href="logos/Clientes/Nilo%20Distribuidora%20-%20Fundo%20grafite.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="obra mix atacarejo ">
+<div class="img"><img loading="lazy" src="logos/Clientes/Obra%20Mix%20Atacarejo.jpg" alt="Obra Mix Atacarejo"></div>
+<figcaption><b>Obra Mix Atacarejo</b><span> </span>
+<div class="dl"><a href="logos/Clientes/Obra%20Mix%20Atacarejo.jpg" download>JPEG</a><a href="logos/Clientes/Obra%20Mix%20Atacarejo.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="parente ferragens colorida">
+<div class="img"><img loading="lazy" src="logos/Clientes/Parente%20Ferragens%20-%20Colorida.jpg" alt="Parente Ferragens"></div>
+<figcaption><b>Parente Ferragens</b><span>Colorida</span>
+<div class="dl"><a href="logos/Clientes/Parente%20Ferragens%20-%20Colorida.jpg" download>JPEG</a><a href="logos/Clientes/Parente%20Ferragens%20-%20Colorida.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="parente ferragens preta">
+<div class="img"><img loading="lazy" src="logos/Clientes/Parente%20Ferragens%20-%20Preta.jpg" alt="Parente Ferragens"></div>
+<figcaption><b>Parente Ferragens</b><span>Preta</span>
+<div class="dl"><a href="logos/Clientes/Parente%20Ferragens%20-%20Preta.jpg" download>JPEG</a><a href="logos/Clientes/Parente%20Ferragens%20-%20Preta.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="ramacon distribuidora com mascote">
+<div class="img"><img loading="lazy" src="logos/Clientes/Ramacon%20-%20Com%20mascote.jpg" alt="Ramacon Distribuidora"></div>
+<figcaption><b>Ramacon Distribuidora</b><span>Com mascote</span>
+<div class="dl"><a href="logos/Clientes/Ramacon%20-%20Com%20mascote.jpg" download>JPEG</a><a href="logos/Clientes/Ramacon%20-%20Com%20mascote.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="ramacon distribuidora sem mascote">
+<div class="img"><img loading="lazy" src="logos/Clientes/Ramacon%20-%20Sem%20mascote.jpg" alt="Ramacon Distribuidora"></div>
+<figcaption><b>Ramacon Distribuidora</b><span>Sem mascote</span>
+<div class="dl"><a href="logos/Clientes/Ramacon%20-%20Sem%20mascote.jpg" download>JPEG</a><a href="logos/Clientes/Ramacon%20-%20Sem%20mascote.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="sampaio distribuidor vertical">
+<div class="img"><img loading="lazy" src="logos/Clientes/Sampaio%20-%20Vertical.jpg" alt="Sampaio Distribuidor"></div>
+<figcaption><b>Sampaio Distribuidor</b><span>Vertical</span>
+<div class="dl"><a href="logos/Clientes/Sampaio%20-%20Vertical.jpg" download>JPEG</a><a href="logos/Clientes/Sampaio%20-%20Vertical.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="sampaio distribuidor horizontal">
+<div class="img"><img loading="lazy" src="logos/Clientes/Sampaio%20-%20Horizontal.jpg" alt="Sampaio Distribuidor"></div>
+<figcaption><b>Sampaio Distribuidor</b><span>Horizontal</span>
+<div class="dl"><a href="logos/Clientes/Sampaio%20-%20Horizontal.jpg" download>JPEG</a><a href="logos/Clientes/Sampaio%20-%20Horizontal.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="bm confirmar nome do cliente">
+<div class="img"><img loading="lazy" src="logos/Clientes/BM.jpg" alt="BM"></div>
+<figcaption><b>BM</b><span>confirmar nome do cliente</span>
+<div class="dl"><a href="logos/Clientes/BM.jpg" download>JPEG</a><a href="logos/Clientes/BM.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="t&amp;c distribuidora ">
+<div class="img"><img loading="lazy" src="logos/Clientes/TeC%20Distribuidora.jpg" alt="T&amp;C Distribuidora"></div>
+<figcaption><b>T&amp;C Distribuidora</b><span> </span>
+<div class="dl"><a href="logos/Clientes/TeC%20Distribuidora.jpg" download>JPEG</a><a href="logos/Clientes/TeC%20Distribuidora.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="impercolor ">
+<div class="img"><img loading="lazy" src="logos/Clientes/Impercolor.jpg" alt="Impercolor"></div>
+<figcaption><b>Impercolor</b><span> </span>
+<div class="dl"><a href="logos/Clientes/Impercolor.jpg" download>JPEG</a><a href="logos/Clientes/Impercolor.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="normatel home center ">
+<div class="img"><img loading="lazy" src="logos/Clientes/Normatel%20Home%20Center.jpg" alt="Normatel Home Center"></div>
+<figcaption><b>Normatel Home Center</b><span> </span>
+<div class="dl"><a href="logos/Clientes/Normatel%20Home%20Center.jpg" download>JPEG</a><a href="logos/Clientes/Normatel%20Home%20Center.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="fortaleza tintas ">
+<div class="img"><img loading="lazy" src="logos/Clientes/Fortaleza%20Tintas.jpg" alt="Fortaleza Tintas"></div>
+<figcaption><b>Fortaleza Tintas</b><span> </span>
+<div class="dl"><a href="logos/Clientes/Fortaleza%20Tintas.jpg" download>JPEG</a><a href="logos/Clientes/Fortaleza%20Tintas.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="lafaiete tintas ">
+<div class="img"><img loading="lazy" src="logos/Clientes/Lafaiete%20Tintas.jpg" alt="Lafaiete Tintas"></div>
+<figcaption><b>Lafaiete Tintas</b><span> </span>
+<div class="dl"><a href="logos/Clientes/Lafaiete%20Tintas.jpg" download>JPEG</a><a href="logos/Clientes/Lafaiete%20Tintas.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="jaguar tintas ">
+<div class="img"><img loading="lazy" src="logos/Clientes/Jaguar%20Tintas.jpg" alt="Jaguar Tintas"></div>
+<figcaption><b>Jaguar Tintas</b><span> </span>
+<div class="dl"><a href="logos/Clientes/Jaguar%20Tintas.jpg" download>JPEG</a><a href="logos/Clientes/Jaguar%20Tintas.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="rede construtora horizontal">
+<div class="img"><img loading="lazy" src="logos/Clientes/Rede%20Construtora%20-%20Horizontal.jpg" alt="Rede Construtora"></div>
+<figcaption><b>Rede Construtora</b><span>Horizontal</span>
+<div class="dl"><a href="logos/Clientes/Rede%20Construtora%20-%20Horizontal.jpg" download>JPEG</a><a href="logos/Clientes/Rede%20Construtora%20-%20Horizontal.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="rede construtora vertical">
+<div class="img"><img loading="lazy" src="logos/Clientes/Rede%20Construtora%20-%20Vertical.jpg" alt="Rede Construtora"></div>
+<figcaption><b>Rede Construtora</b><span>Vertical</span>
+<div class="dl"><a href="logos/Clientes/Rede%20Construtora%20-%20Vertical.jpg" download>JPEG</a><a href="logos/Clientes/Rede%20Construtora%20-%20Vertical.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="districom ">
+<div class="img"><img loading="lazy" src="logos/Clientes/Districom.jpg" alt="Districom"></div>
+<figcaption><b>Districom</b><span> </span>
+<div class="dl"><a href="logos/Clientes/Districom.jpg" download>JPEG</a><a href="logos/Clientes/Districom.pdf" download class="alt">PDF</a></div></figcaption></figure><figure class="card" data-q="eitah live shop ">
+<div class="img"><img loading="lazy" src="logos/Clientes/Eitah%20Live%20Shop.jpg" alt="Eitah Live Shop"></div>
+<figcaption><b>Eitah Live Shop</b><span> </span>
+<div class="dl"><a href="logos/Clientes/Eitah%20Live%20Shop.jpg" download>JPEG</a><a href="logos/Clientes/Eitah%20Live%20Shop.pdf" download class="alt">PDF</a></div></figcaption></figure></div></section>
+</main>
+<footer class="w">Áthila Mendes Representações · atualizado em 30/11/2026. Marcas e logos pertencem aos respectivos titulares. Os JPEGs das marcas vêm de arquivos pequenos (300 a 500 px), bons para tela e WhatsApp.</footer>
+<div id="msg" hidden></div>
+
+<script>
+const root=document.documentElement;const tgb=[...document.querySelectorAll('.tg button')];
+function setTheme(t,keep){if(t==='auto')root.removeAttribute('data-theme');else root.setAttribute('data-theme',t);tgb.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.th===t)));if(keep){try{localStorage.setItem('brandbook-tema',t)}catch(_){}}}
+let saved='light';try{saved=localStorage.getItem('brandbook-tema')||'light'}catch(_){}
+setTheme(saved,false);
+tgb.forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.th,true)));
+const q=document.getElementById('q');q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hide',!!v&&!c.dataset.q.includes(v)))});
+</script>
+</body></html>
